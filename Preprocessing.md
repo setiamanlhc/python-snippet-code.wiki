@@ -36,6 +36,16 @@ Group column is for reference only, it is not created from groupby function.
 ```python
 df.pivot_table(values='ap_hi', index=['active', 'cardio'], columns='gender_label', aggfunc=['mean','min'])
 ```
+![Output](https://github.com/setiamanlhc/python-snippet-code/blob/master/Pivot-ap_hi.PNG)
+
+
+# Unpivot Table
+```python
+df_long = df.melt(id_vars=['Channel_Label', 'Region_Label'], 
+                  value_vars=['Fresh', 'Milk', 'Grocery', 'Frozen', 'Detergents_Paper', 'Delicassen'], 
+                  var_name='product_type', 
+                  value_name='sales')
+```
 
 # Creating Pair plot
 Calculate average and minimum 'ap_hi' of male and female for the group of 'active' and 'cardio'.
