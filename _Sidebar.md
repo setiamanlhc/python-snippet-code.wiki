@@ -1,8 +1,8 @@
 # Table of contents
-* [Pandas][pandas]
-* [Machine Learning][ml]
+* [Preprocessing][pandas]
+* [Exploratory Data Analysis (EDA)]
 
-[pandas]: https://github.com/setiamanlhc/python-snippet-code/wiki/Pandas
-[preprocessing]: https://github.com/setiamanlhc/python-snippet-code/wiki/Preprocessing
+[preprocessing]: https://github.com/setiamanlhc/python-snippet-code/wiki/Exploratory-Data-Analysis-(EDA)
+[eda]: https://github.com/setiamanlhc/python-snippet-code/wiki/Preprocessing
 
 [ml]: https://github.com/setiamanlhc/python-snippet-code/wiki/Machine-Learning
