@@ -1,5 +1,5 @@
 
-**Display structure of your dataset**
+**Display data structure **
 
 ```python
 df.info()
@@ -53,5 +53,3 @@ df.describe()
 |  | | 
 |  | | 
 
-
-# Data Manipulation
