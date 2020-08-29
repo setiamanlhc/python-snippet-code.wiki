@@ -3,10 +3,13 @@
 * [Preprocessing][preprocessing]
 * [Exploratory Data Analysis (EDA)][eda]
 * [Train Test Split][tts]
+* [SVC Model][svc]
 * [Decision Trees Model][decisiontree]
 * [Random Forests][randomforest]
 * [PCA Model][pca]
 
+
+[svc]: https://github.com/setiamanlhc/python-snippet-code/wiki/SVC-Model
 [pca]: https://github.com/setiamanlhc/python-snippet-code/wiki/PCA-Model
 [randomforest]: https://github.com/setiamanlhc/python-snippet-code/wiki/Random-Forests
 [decisiontree]: https://github.com/setiamanlhc/python-snippet-code/wiki/Decision-Trees-Model
