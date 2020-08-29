@@ -40,13 +40,14 @@ df.pivot_table(values='ap_hi', index=['active', 'cardio'], columns='gender_label
 
 
 # Unpivot Table
+Convert wide format data to long format data.
 ```python
 df_long = df.melt(id_vars=['Channel_Label', 'Region_Label'], 
                   value_vars=['Fresh', 'Milk', 'Grocery', 'Frozen', 'Detergents_Paper', 'Delicassen'], 
                   var_name='product_type', 
                   value_name='sales')
 ```
-
+![Output](https://github.com/setiamanlhc/python-snippet-code/blob/master/unpivot-melt.png)
 # Creating Pair plot
 Calculate average and minimum 'ap_hi' of male and female for the group of 'active' and 'cardio'.
 
