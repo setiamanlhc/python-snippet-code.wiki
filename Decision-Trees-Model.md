@@ -1,11 +1,3 @@
-# Train Test Split
-
-```python
-from sklearn.tree import DecisionTreeClassifier
-X = df.drop('Kyphosis',axis=1)
-y = df['Kyphosis']
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.30)
-```
 
 # Train Data
 ```python
