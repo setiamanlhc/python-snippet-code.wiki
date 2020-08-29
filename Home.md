@@ -6,9 +6,13 @@ Table of contents
 # My menu
 * [Home][home]
 * [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Markdown][markdown]
 
+[markdown]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [asermanual]: https://github.com/myproject/wiki/User-manual
+
+``
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This will appear with six space characters in front of it
 ``
