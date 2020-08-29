@@ -18,3 +18,28 @@ dff = scaler_std.fit_transform(df[features])
 #Create a new Dataframe
 dff = pd.DataFrame(dff, columns=features)
 ```
+# Using GroupBy
+
+calculate average api_hi and api_lo from combination of active and cardio fields.
+```python
+df.groupby(['active','cardio'])[['ap_hi','ap_lo']].mean()
+```
+Group column is for reference only, it is not created from groupby function.
+| Group | active | cardio | ap_hi| ap_lo|
+| -----|-----|-----|-----|-----|
+| 1 | no     | no     |  119.418 419| 78.232473     |
+| 2 | no     | yes    |  132.217714| 84.076955| 
+| 3 | yes    | no     |   119.235340| 78.094759|
+| 4 | no     | yes    |  133.803466| 84.746746|
+
+# Using Pivot Table
+```python
+df.pivot_table(values='ap_hi', index=['active', 'cardio'], columns='gender_label', aggfunc=['mean','min'])
+```
+
+# Creating Pair plot
+Calculate average and minimum 'ap_hi' of male and female for the group of 'active' and 'cardio'.
+
+```python
+sns.pairplot(df,hue='TARGET CLASS',palette='coolwarm')
+```
