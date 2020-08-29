@@ -5,7 +5,9 @@
 * [Train Test Split][tts]
 * [Decision Trees Model][decisiontree]
 * [Random Forests][randomforest]
+* [PCA Model][pca]
 
+[pca]: https://github.com/setiamanlhc/python-snippet-code/wiki/PCA-Model
 [randomforest]: https://github.com/setiamanlhc/python-snippet-code/wiki/Random-Forests
 [decisiontree]: https://github.com/setiamanlhc/python-snippet-code/wiki/Decision-Trees-Model
 [get]: https://github.com/setiamanlhc/python-snippet-code/wiki/Get-and-Export-Data
