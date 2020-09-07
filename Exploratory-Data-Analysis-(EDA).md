@@ -82,3 +82,21 @@ Group column is for reference only, it is not created from groupby function.
 |  | | 
 |  | | 
 
+# EDA Using Chart
+
+## create heatmap
+```python
+matrix_corr = df.corr()
+sns.heatmap(matrix_corr, annot=True)
+```
+
+## Create pairplot
+```python
+sns.pairplot(df)
+```
+
+## Scatterplot for Visualizing Relationship between 2 Variables
+
+```python
+sns.scatterplot('Father', 'Height', hue='Gender', data=df)
+```
