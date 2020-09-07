@@ -36,3 +36,12 @@ iris = sns.load_dataset('iris')
 ```python
 df.to_csv('mydata.csv')
 ```
+## Copy data to Clipbard so you can paste it to excel
+```python
+df_samples.to_clipboard(True)
+```
+
+## import data from Clipboard
+```python
+df_samples.from_clipboard()
+```
