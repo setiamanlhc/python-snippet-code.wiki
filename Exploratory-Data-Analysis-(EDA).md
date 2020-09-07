@@ -59,6 +59,19 @@ df.groupby(['col1']).sum()
 df.groupby(['col1']).mean()
 df.groupby(['col1']).median()
 ```
+## Using GroupBy with multiple columns on GroupBy and Calculation culumns
+
+calculate average api_hi and api_lo from combination of active and cardio fields.
+```python
+df.groupby(['active','cardio'])[['ap_hi','ap_lo']].mean()
+```
+Group column is for reference only, it is not created from groupby function.
+| Group | active | cardio | ap_hi| ap_lo|
+| -----|-----|-----|-----|-----|
+| 1 | no     | no     |  119.418 419| 78.232473     |
+| 2 | no     | yes    |  132.217714| 84.076955| 
+| 3 | yes    | no     |   119.235340| 78.094759|
+| 4 | Yes    | yes    |  133.803466| 84.746746|
 
 | Script        | Description   | 
 | ------------- |:-------------:| 
