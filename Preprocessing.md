@@ -1,3 +1,11 @@
+# Merging or Concatenate Datasets
+
+```python
+df = pd.concat([df1,df2,df3])
+df = pd.merge(df1, df2, how='left', left_on = 'key1', right_on = 'key2')  #merge on left_on for df1, right_on for df2
+df = pd.merge(df1, df2, how='inner', on=['key1', 'key2']) #merge on two keys
+```
+
 # Create a new Dataset using Scaler function
 
 [StandardScaler](https://scikit-learn.org/stable/modules/preprocessing.html) will reduce the bias of data by transforming outlier to be more appropriate. Below example is using IRIS dataset. The features variable is used to hold numerical columns holding the list of columns from IRIS dataset except for 'species' column.
