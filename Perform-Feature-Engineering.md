@@ -47,7 +47,25 @@ Using split function
 df[<col name 1>] , df[<col name 2>] = df[<col name to be splitted up>].str.split(<split token>,1).str
 ```
 
+# Updating existing Column 
 
+Using apply method to update existing column
+```python
+def convert_inch_to_cm(row):
+    inch_to_cm = 2.54
+    row['Father'] = row['Father'] * inch_to_cm
+    row['Mother'] = row['Mother'] * inch_to_cm
+    row['Height'] = row['Height'] * inch_to_cm
+    return row
+df = df.apply(convert_inch_to_cm, axis=1)
+```
+Using pandas vectorized functions
+```python
+df[['Father', 'Mother', 'Height']] = df[['Father', 'Mother', 'Height']] * 2.54
+
+#vectorized function to create new columns. 
+df[['Father_m', 'Mother_m', 'Height_m']] = df[['Father', 'Mother', 'Height']] / 100
+```
 # Drop Column 
 ```python
 df_combined = df_combined.drop(['teacher'], axis=1)
@@ -55,6 +73,20 @@ df_combined = df_combined.drop(['teacher'], axis=1)
 # Drop duplicate
 df = df.drop_duplicates(subset = <list of column names>, keep = <'last' | 'first')
 ```
+
+# Using map function to standardize code table
+```python
+# Create the mapping in a dictionary
+mapping_dict_gender = {
+    'M': 'M',
+    'F': 'F',
+    'female': 'F',
+    'male': 'M'
+}
+
+df['Gender'] = df['Gender'].map(mapping_dict_gender)
+```
+
 
 
 # Reorder or rename your Columns
