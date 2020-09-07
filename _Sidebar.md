@@ -15,7 +15,6 @@
 [decisiontree]: https://github.com/setiamanlhc/python-snippet-code/wiki/Decision-Trees-Model
 [get]: https://github.com/setiamanlhc/python-snippet-code/wiki/Get-and-Export-Data
 [tts]: https://github.com/setiamanlhc/python-snippet-code/wiki/Train-Test-Split
-[preprocessing]: https://github.com/setiamanlhc/python-snippet-code/wiki/Exploratory-Data-Analysis-(EDA)
-[eda]: https://github.com/setiamanlhc/python-snippet-code/wiki/Preprocessing
-
+[preprocessing]: https://github.com/setiamanlhc/python-snippet-code/wiki/Preprocessing
+[eda]: https://github.com/setiamanlhc/python-snippet-code/wiki/Exploratory-Data-Analysis-(EDA)
 [ml]: https://github.com/setiamanlhc/python-snippet-code/wiki/Machine-Learning
