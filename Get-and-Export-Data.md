@@ -10,7 +10,22 @@ import seaborn as sns
 Next is to import superstore dataset by using pandas read_csv function. read_csv only required one mandatory parameter, your CSV file name. If you CSV has different separator other then comma, you shall add 'sep' parameter to tell pandas to read your file correctly.
 
 ```python
-df = pd.read_csv('Superstore.csv', sep=',')
+df = pd.read_csv('Superstore.csv', sep=',', quotechar'"')
+
+# import and apply null value to 'no info' and '.' values during import
+df = pd.read_csv("data/cereal.csv", skiprows = 1, na_values = ['no info', '.'])
+
+# import subset of columns
+pd.read_csv('file_name.csv', usecols= ['column_name1','column_name2'])
+
+# import with Index column
+pd.read_csv('file_name.csv',index_col='Name') # Use 'Name' column as index
+
+```
+
+# Read Excel
+```python
+df = pd.read_excel(SOURCE, sheet_name='Sheet1', dtype = {'col name': np.float64 | np.int32 | object})
 ```
 
 # Loading sample data from Seaborn library
