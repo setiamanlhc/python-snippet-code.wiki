@@ -2,13 +2,14 @@
 * [Get & Export Data][get]
 * [Preprocessing][preprocessing]
 * [Exploratory Data Analysis (EDA)][eda]
+* [Perform Feature Enginneering][feature-engineering]
 * [Train Test Split][tts]
 * [SVC Model][svc]
 * [Decision Trees Model][decisiontree]
 * [Random Forests][randomforest]
 * [PCA Model][pca]
 
-
+[feature-engineering]: https://github.com/setiamanlhc/python-snippet-code/wiki/Perform-Feature-Engineering
 [svc]: https://github.com/setiamanlhc/python-snippet-code/wiki/SVC-Model
 [pca]: https://github.com/setiamanlhc/python-snippet-code/wiki/PCA-Model
 [randomforest]: https://github.com/setiamanlhc/python-snippet-code/wiki/Random-Forests
