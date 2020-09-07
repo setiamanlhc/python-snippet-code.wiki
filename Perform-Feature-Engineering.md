@@ -7,6 +7,7 @@ df_clean = df.dropna()
 df_clean2 = df.fillna(value='0')
 ```
 
+# Create new column
 Get average value of the column and fill it into Null Cell
 ```python
 avg_score = df['marks'].mean()
@@ -29,7 +30,9 @@ df_teachers = pd.read_csv(SOURCE_TEACHERS)
 df_abcde = pd.concat([df_abc,df_de])
 df_combined = pd.merge(df_abcde, df_teachers, how='left', on = 'class')
 ```
-# Create new Column using apply
+# Create new Column 
+
+Using function
 ```python
 def remove_teacher(row):
     name = row['teacher']
@@ -39,10 +42,21 @@ def remove_teacher(row):
 df_combined['teacher_new'] = df_combined.apply(remove_teacher, axis=1)
 ```
 
+Using split function
+```python
+df[<col name 1>] , df[<col name 2>] = df[<col name to be splitted up>].str.split(<split token>,1).str
+```
+
+
 # Drop Column 
 ```python
 df_combined = df_combined.drop(['teacher'], axis=1)
+
+# Drop duplicate
+df = df.drop_duplicates(subset = <list of column names>, keep = <'last' | 'first')
 ```
+
+
 # Reorder or rename your Columns
 ```python
 df = df[
