@@ -39,9 +39,25 @@ Display random sampling of 10 records.
 df.sample(10)
 ```
 
+# Extract Dataframe with Null values
+```python
+df[ df['user_id'].isnull()]
+```
+
 Get statistic of your dataset.
 ```python
 df.describe()
+```
+
+# Sort Dataframe
+```python
+df.sort_values(by=['col1', 'col2'], ascending=True)
+```
+# Using Groupby
+```python
+df.groupby(['col1']).sum()
+df.groupby(['col1']).mean()
+df.groupby(['col1']).median()
 ```
 
 | Script        | Description   | 
