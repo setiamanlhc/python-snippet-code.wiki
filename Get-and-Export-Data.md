@@ -10,6 +10,8 @@ import seaborn as sns
 Next is to import superstore dataset by using pandas read_csv function. read_csv only required one mandatory parameter, your CSV file name. If you CSV has different separator other then comma, you shall add 'sep' parameter to tell pandas to read your file correctly.
 
 ```python
+df = pd.read_csv('..\\raw_data\\hotel_booking_dataset.csv')
+
 df = pd.read_csv('Superstore.csv', sep=',', quotechar'"')
 
 # import and apply null value to 'no info' and '.' values during import
