@@ -94,16 +94,14 @@ df['Gender'] = df['Gender'].map(mapping_dict_gender)
 
 # Reorder or rename your Columns
 ```python
-df = df[
-    [
-        <1st column name>,
-        <2nd column name>,
-        <3rd column name>,
-        ...
-    ]
-]
+#Using Dictionary mapping
+d = { 'old1': 'new column1', 'old2': 'new column 2' }
 
 df.rename(columns = d, inplace = False)
+
+# direct renaming based on position
+new_colnames = ['hotel', 'market_segment', 'repeat_guest_no', 'repeat_guest_yes']
+df_pivot.columns = new_colnames
 
 ```
 
