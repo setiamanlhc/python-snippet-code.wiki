@@ -70,6 +70,9 @@ df[['Father_m', 'Mother_m', 'Height_m']] = df[['Father', 'Mother', 'Height']] / 
 ```python
 df_combined = df_combined.drop(['teacher'], axis=1)
 
+# drop the 'Alpha2_code' column that we don't need
+mapping_country_3codes.drop(['Alpha2_code'], axis=1, inplace=True)
+
 # Drop duplicate
 df = df.drop_duplicates(subset = <list of column names>, keep = <'last' | 'first')
 ```
@@ -99,6 +102,9 @@ df = df[
         ...
     ]
 ]
+
+df.rename(columns = d, inplace = False)
+
 ```
 
 
