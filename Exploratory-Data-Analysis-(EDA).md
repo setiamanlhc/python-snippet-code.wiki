@@ -73,6 +73,12 @@ Group column is for reference only, it is not created from groupby function.
 | 3 | yes    | no     |   119.235340| 78.094759|
 | 4 | Yes    | yes    |  133.803466| 84.746746|
 
+Another example using multiple function 
+```python
+
+# Calculate the min, average, median, max total_stays for each of the market_segment_type
+df_pivot.groupby(['market_segment'])[['row_total']].agg(['min','mean','median','max'])
+```
 | Script        | Description   | 
 | ------------- |:-------------:| 
 | df['Category'].unique() |select distinct category | 
