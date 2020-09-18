@@ -1,5 +1,9 @@
 
 '''python
+df_dummies = pd.get_dummies(df[cols_categorical_to_transform], drop_first=True)
+
+df = pd.concat([df, df_dummies], axis=1)
+
 target = 'Height'
 features = ['Father', 'Mother', 'Kids']
 
