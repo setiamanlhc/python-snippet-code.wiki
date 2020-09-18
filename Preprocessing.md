@@ -4,6 +4,9 @@
 df = pd.concat([df1,df2,df3])
 df = pd.merge(df1, df2, how='left', left_on = 'key1', right_on = 'key2')  #merge on left_on for df1, right_on for df2
 df = pd.merge(df1, df2, how='inner', on=['key1', 'key2']) #merge on two keys
+
+#using dataframe to join
+df3 = df2.merge(df, how='left', on=['Class', 'Seat_No'])
 ```
 
 # Create a new Dataset using Scaler function
