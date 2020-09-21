@@ -1,4 +1,21 @@
-# Merging or Concatenate Datasets
+# Create Dummies Data
+
+Create dummy data and concatenate it with main data to convert categorial column as numerical column.
+
+```python
+cols_categorical_to_transform = [
+    'hotel',
+    'market_segment',
+    'is_repeated_guest',
+    'reserved_room_type',
+    'country'
+]
+
+df_dummies = pd.get_dummies(df[cols_categorical_to_transform], drop_first=True)
+
+df2 = pd.concat([df, df_dummies], axis=1)
+```
+# Concatenate and Merging
 
 ```python
 df = pd.concat([df1,df2,df3])
