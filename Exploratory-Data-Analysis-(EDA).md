@@ -8,6 +8,9 @@ len(df[df['gender_label']=='Female'].index )
 
 #count for specific column. SQL Statement same as "select bmi_risk, count(1) from table group by bmi_risk"
 df['bmi_risk'].value_counts()
+
+#using Groupby to count
+df.groupby(['smoke','alco']).size()
 ```
 
 **Display data structure **
