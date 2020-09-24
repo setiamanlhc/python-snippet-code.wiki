@@ -1,3 +1,40 @@
+# Data Conversion using apply function
+when your function returns 'row' at the end (like example below)
+the output returned by the df.apply() will be a Data Frame
+
+when your function returns a row['column_name'] like what you have been using so far,
+the output returned by the df.apply() will be a column
+
+```python
+def convert_inch_to_cm(row):
+    inch_to_cm = 2.54
+    row['Father'] = row['Father'] * inch_to_cm
+    row['Mother'] = row['Mother'] * inch_to_cm
+    row['Height'] = row['Height'] * inch_to_cm
+    return row
+
+df = df.apply(convert_inch_to_cm, axis=1)
+```
+
+# Data conversion using Vectorized functions
+```python
+# Convert height in Inc to CM
+df[['Father', 'Mother', 'Height']] = df[['Father', 'Mother', 'Height']] * 2.54
+
+```
+
+# Data conversion using map
+```python
+mapping_dict_gender = {
+    'M': 'M',
+    'F': 'F',
+    'female': 'F',
+    'male': 'M'
+}
+
+df['Gender'] = df['Gender'].map(mapping_dict_gender)
+```
+
 # Create Dummies Data
 
 Create dummy data and concatenate it with main data to convert categorial column as numerical column.
