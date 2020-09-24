@@ -90,6 +90,11 @@ df_pivot.groupby(['market_segment'])[['row_total']].agg(['min','mean','median','
 
 # EDA Using Chart
 
+## Correlation in table format
+```python
+df.corr()
+```
+
 ## create heatmap
 ```python
 matrix_corr = df.corr()
