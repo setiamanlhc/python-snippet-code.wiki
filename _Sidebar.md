@@ -8,7 +8,9 @@
 * [Decision Trees Model][decisiontree]
 * [Random Forests][randomforest]
 * [PCA Model][pca]
+* [Linear Regression][linearregression]
 
+[linearregression]: https://github.com/setiamanlhc/python-snippet-code/wiki/Linear-Regression
 [feature-engineering]: https://github.com/setiamanlhc/python-snippet-code/wiki/Perform-Feature-Engineering
 [svc]: https://github.com/setiamanlhc/python-snippet-code/wiki/SVC-Model
 [pca]: https://github.com/setiamanlhc/python-snippet-code/wiki/PCA-Model
