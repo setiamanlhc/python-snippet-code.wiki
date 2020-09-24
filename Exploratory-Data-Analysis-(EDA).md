@@ -6,7 +6,8 @@ len(df.index)
 #Count for Female only
 len(df[df['gender_label']=='Female'].index )
 
-
+#count for specific column. SQL Statement same as "select bmi_risk, count(1) from table group by bmi_risk"
+df['bmi_risk'].value_counts()
 ```
 
 **Display data structure **
