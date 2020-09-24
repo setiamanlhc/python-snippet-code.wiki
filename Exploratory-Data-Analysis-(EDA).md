@@ -1,3 +1,13 @@
+# Count number of record in Dataframe
+```python
+#Total row in DF
+len(df.index)
+
+#Count for Female only
+len(df[df['gender_label']=='Female'].index )
+
+
+```
 
 **Display data structure **
 
