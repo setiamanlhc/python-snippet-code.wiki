@@ -12,7 +12,7 @@ Next is to import superstore dataset by using pandas read_csv function. read_csv
 ```python
 df = pd.read_csv('..\\raw_data\\hotel_booking_dataset.csv')
 
-df = pd.read_csv('Superstore.csv', sep=',', quotechar'"')
+df = pd.read_csv('Superstore.csv', sep=',', quotechar='"')
 
 # import and apply null value to 'no info' and '.' values during import
 df = pd.read_csv("data/cereal.csv", skiprows = 1, na_values = ['no info', '.'])
