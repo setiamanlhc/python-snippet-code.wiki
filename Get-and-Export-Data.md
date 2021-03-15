@@ -30,14 +30,27 @@ pd.read_csv('file_name.csv',index_col='Name') # Use 'Name' column as index
 df = pd.read_excel(SOURCE, sheet_name='Sheet1', dtype = {'col name': np.float64 | np.int32 | object})
 ```
 
+Read Excek with limited column.
+Folder must be separarted with double backslash.
+```python
+SOURCE = "C:\\01WorkingFiles\\datafile.xlsx"
+columns = ["Main Question", "Reference to Activity List  (Y/N)","Variable", "Label","Shortened Label","Topic"]
+df = pd.read_excel(SOURCE, sheet_name='Variable', usecols=columns)
+```
+
 # Loading sample data from Seaborn library
 ```python
 iris = sns.load_dataset('iris')
 ```
-# Export to CSV
+# Export to CSV with separator and header option
+```python
+df.to_csv('Question_bank.csv', index=False, header=True, quotechar='"')
+```
+
 ```python
 df.to_csv('mydata.csv')
 ```
+
 ## Copy data to Clipbard so you can paste it to excel
 ```python
 df_samples.to_clipboard(True)
